@@ -134,15 +134,6 @@ python eval_asr.py 100 ./models/PhoWhisper-medium-lora-merged
 
 The helper scripts write their detailed output to text files so Vietnamese text can be inspected in an editor (some terminals drop combining diacritics).
 
-## Docker
-
-The container runs fully offline. The mounted split folder (default `/data`) must contain `<split>.jsonl`, `audio/`, the tools catalog and `zaic_tools/`; the result is written to `result/submission.jsonl`. Please adjust the files to the organisers' Docker guide if it differs.
-
-```bash
-bash make_requirements.sh          # pins library versions from the current environment
-bash docker_test.sh                # build + run on 20 public_test samples with --network none
-```
-
 ## Acknowledgements
 
 [PhoWhisper](https://github.com/VinAIResearch/PhoWhisper) (VinAI Research) and [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) (Alibaba). Please check each model's licence before reuse.
