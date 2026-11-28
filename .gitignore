@@ -1,0 +1,18 @@
+# Chặn tất cả mặc định
+*
+
+# Cho phép các file quản lý & code ở thư mục gốc
+!.gitignore
+!*.py
+!*.sh
+!Dockerfile
+!requirements.txt
+!pyproject.toml
+!uv.lock
+!README.md
+
+# Cho phép toàn bộ thư mục src/ (trừ file rác bên trong)
+!src/
+!src/**
+src/**/__pycache__/
+src/**/*.pyc
